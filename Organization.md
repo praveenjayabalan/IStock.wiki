@@ -1,1 +1,1 @@
-Curd for Organization info 
+CRUD for Organization info 
