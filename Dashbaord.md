@@ -1,1 +1,1 @@
-Dashbaord page consists of All pictorial info about stocks
+Dashboard page consists of All pictorial info about stocks
