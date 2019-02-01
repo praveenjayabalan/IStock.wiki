@@ -1,1 +1,1 @@
-Curd for Supplier
+CRUD for Supplier
